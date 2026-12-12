@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 2.0
+# ROCKLINE OS — AXIOM Field Edition 2.1
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -27,3 +27,6 @@ Bounded natural-language shortcuts, 3x3 DC resistor mesh with multiple open edge
 
 ## TITAN mobile
 Mobile layout, focused labs, explicit chat tool routes, local photo preview/share, diagnostics and completed INFINITY result checkpoints (plaintext only; disabled under active encryption). In-progress computation cannot resume. No OCR or native build shipped. Browser regression tests use Chromium mobile viewport, not physical iOS. Native wrapper preparation is documented in native/README.md.
+
+## TITAN X
+Streaming local AI, deterministic in-progress search restoration when plaintext storage is enabled, two-pointer zoom and pan, encrypted-save warnings and guarded locking. Native project preparation in native/. No physical iOS testing or live model inference verification. Export backups before encryption; progress checkpoints are cleared on successful migration and not saved while encrypted.

@@ -32,3 +32,6 @@ test('SINGULARITY II mesh conservation and disconnected source',()=>{const a=s2.
 test('natural routing is bounded',()=>{assert.deepEqual(s2.natural('calculate copper loss for 100 mm length, 1 mm width, 35 um thickness, 2 A').values,[100,1,35,2]);assert.equal(s2.natural('open 3d lab').tool,'dimensionPanel');assert.throws(()=>s2.natural('execute arbitrary code'))});
 
 test('TITAN mobile assets and controls',()=>{new vm.Script(fs.readFileSync('titan.js','utf8'));for(const id of ['titanChat','titanLab','captureFile','titanCheck','chatToolHelp','secureEnable','infRun','dimCanvas','docForm'])assert.ok(html.includes('id="'+id+'"'));assert.ok(fs.readFileSync('sw.js','utf8').includes('./titan.css'))});
+
+test('INFINITY checkpoint resumes exactly',()=>{const opts={seed:9,count:1000,volumeMM3:14,totalCurrent:4};let checkpoint;const a=runExperiment(opts,p=>{if(p.evaluated===500)checkpoint=p.checkpoint});assert.ok(checkpoint);const b=runExperiment(opts,()=>{},checkpoint);assert.deepEqual(a,b);assert.throws(()=>runExperiment({...opts,seed:10},()=>{},checkpoint));});
+test('TITAN X runtime syntax and cache version',()=>{for(const f of ['dimension.js','singularity2.js','titan.js'])new vm.Script(fs.readFileSync(f,'utf8'));assert.match(fs.readFileSync('sw.js','utf8'),/rockline-field-v2\.1/);assert.match(fs.readFileSync('model-worker.js','utf8'),/TextStreamer/)});
