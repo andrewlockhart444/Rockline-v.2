@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.4
+# ROCKLINE OS — AXIOM Field Edition 1.5
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -18,3 +18,6 @@ Select Qwen 0.5B or experimental 1.5B in Settings. Import nonconfidential TXT/Ma
 
 ## DIMENSION
 Open from Mission Control or the Lab. Rotate a single copper bar or two ideal parallel bars by touch or sliders, change dimensions/current, calculate DC loss, voltage drop, mass and current density, save a calculation or export editable OpenSCAD. This is real 3D solid visualization with ideal DC calculations, not coupled multiphysics, safe-current ratings or fabrication validation. All functions run locally.
+
+## SINGULARITY initial integration
+JARVIS explicit local tool routing; AEGIS ideal parallel-path DC model; PROMETHEUS Crossref metadata search with consent; HIVE structured review templates; VAULT encrypted backup and validated restore (active storage still plaintext); ORACLE browser speech synthesis and optional speech recognition. External search and physical phone/browser compatibility require live testing. No autonomous agents, full thermal solver or secure active vault.
