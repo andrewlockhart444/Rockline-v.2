@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.5
+# ROCKLINE OS — AXIOM Field Edition 1.6
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -21,3 +21,6 @@ Open from Mission Control or the Lab. Rotate a single copper bar or two ideal pa
 
 ## SINGULARITY initial integration
 JARVIS explicit local tool routing; AEGIS ideal parallel-path DC model; PROMETHEUS Crossref metadata search with consent; HIVE structured review templates; VAULT encrypted backup and validated restore (active storage still plaintext); ORACLE browser speech synthesis and optional speech recognition. External search and physical phone/browser compatibility require live testing. No autonomous agents, full thermal solver or secure active vault.
+
+## SINGULARITY II experimental
+Bounded natural-language shortcuts, 3x3 DC resistor mesh with multiple open edges, sequential local model reviews, opt-in AES-GCM active record encryption. Export backup first, use one tab, lock before closing. No recovery for forgotten passwords. Active-memory and third-party script risks remain; not audited for confidential records. Browser migration, lock and model workflow require device testing.
