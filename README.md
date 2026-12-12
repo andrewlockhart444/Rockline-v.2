@@ -33,3 +33,6 @@ Streaming local AI, deterministic in-progress search restoration when plaintext 
 
 ## LEGION 2.2
 33 configurable role slots, a maximum of two numerical search tasks per campaign at 1,000 evaluations each, device-dependent concurrency of one or two, dependency ordering, actual local tool execution and optional sequential AXIOM reviews. Default campaign uses eight enabled roles. Pause terminates active numerical workers; saved progress can be resumed. Checkpoints persist only when active encryption is off; encrypted mode keeps current campaign in memory. Local model outputs remain unverified. No background or remote agents, paid API, or confidential public data.
+
+## LEGION X 2.3
+Explicit Plan from command uses bounded keyword rules; default manual role selection remains available. Preview and edit dependencies by role ID; cycles and invalid dependencies rejected. Adaptive policy uses one worker when model loaded or eco selected, up to two otherwise, and pauses campaigns when hidden. Independent seeds compared under matching inputs; deterministic synthesis distinguishes numerical checks from unverified AI reviews. Older checkpoints remain readable. No arbitrary agent execution, physical validation or independent solver.
