@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.3
+# ROCKLINE OS — AXIOM Field Edition 1.4
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -15,3 +15,6 @@ The Lab runs an actual seeded five-edge fixed-current DC conductor optimization 
 
 ## Local knowledge and AI
 Select Qwen 0.5B or experimental 1.5B in Settings. Import nonconfidential TXT/Markdown or paste notes in Library. Keyword retrieval supplies up to three excerpts to the local model; the offline core can display excerpts directly. Library records persist locally and are included in JSON backup/restore. No encrypted storage or sync. Model inference on iPhone remains unverified.
+
+## DIMENSION
+Open from Mission Control or the Lab. Rotate a single copper bar or two ideal parallel bars by touch or sliders, change dimensions/current, calculate DC loss, voltage drop, mass and current density, save a calculation or export editable OpenSCAD. This is real 3D solid visualization with ideal DC calculations, not coupled multiphysics, safe-current ratings or fabrication validation. All functions run locally.
