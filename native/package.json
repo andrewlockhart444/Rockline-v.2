@@ -1,0 +1,26 @@
+{
+  "name": "rockline-native",
+  "version": "2.1.1",
+  "private": true,
+  "scripts": {
+    "stage": "node prepare.cjs",
+    "check": "node --test prepare.test.cjs",
+    "ios:add": "npm run stage && cap add ios",
+    "ios:sync": "npm run stage && cap sync ios",
+    "ios:open": "cap open ios",
+    "android:add": "npm run stage && cap add android",
+    "android:sync": "npm run stage && cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "7.4.3",
+    "@capacitor/ios": "7.4.3",
+    "@capacitor/android": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
