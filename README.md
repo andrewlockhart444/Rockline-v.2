@@ -30,3 +30,6 @@ Mobile layout, focused labs, explicit chat tool routes, local photo preview/shar
 
 ## TITAN X
 Streaming local AI, deterministic in-progress search restoration when plaintext storage is enabled, two-pointer zoom and pan, encrypted-save warnings and guarded locking. Native project preparation in native/. No physical iOS testing or live model inference verification. Export backups before encryption; progress checkpoints are cleared on successful migration and not saved while encrypted.
+
+## LEGION 2.2
+33 configurable role slots, a maximum of two numerical search tasks per campaign at 1,000 evaluations each, device-dependent concurrency of one or two, dependency ordering, actual local tool execution and optional sequential AXIOM reviews. Default campaign uses eight enabled roles. Pause terminates active numerical workers; saved progress can be resumed. Checkpoints persist only when active encryption is off; encrypted mode keeps current campaign in memory. Local model outputs remain unverified. No background or remote agents, paid API, or confidential public data.
