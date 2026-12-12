@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.1
+# ROCKLINE OS — AXIOM Field Edition 1.2
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -9,3 +9,6 @@ Open the deployed HTTPS site in Safari, use Share > Add to Home Screen. Offline 
 
 ## Validation
 GitHub Actions runs static checks on the HTML, worker scripts, manifest and command/engineering logic. These do not certify browser compatibility, AI inference or security. Run locally with Node: node --test tests/smoke.test.cjs.
+
+## INFINITY
+The Lab runs an actual seeded five-edge fixed-current DC conductor optimization in a dedicated browser worker. Up to one million random samples per run; cancellation stops the worker. Results include uniform baseline, analytic lower bound, material/current/energy checks and JSON export. The analytic result is not a physical test; no thermal, fault or fabrication model. Keep app open during computation.

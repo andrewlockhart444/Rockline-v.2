@@ -8,3 +8,7 @@ test('24 unique commands',()=>assert.equal(vm.runInContext('new Set(commands.map
 test('command routing and no fake AI',()=>{assert.match(vm.runInContext("coreReply('AXIOM')",ctx),/RMS/);assert.match(vm.runInContext("coreReply('zzzz')",ctx),/offline research guide/)});
 test('copper physics and invalid inputs',()=>{const r=vm.runInContext('calc(100,1,35,2)',ctx);assert.ok(Math.abs(r.R-.048)<1e-12);assert.ok(Math.abs(r.P-.192)<1e-12);assert.throws(()=>vm.runInContext('calc(100,0,35,2)',ctx))});
 test('new controls exist',()=>{for(const id of ['commandSearch','ledgerSearch','importFile','offlineStatus','refreshApp'])assert.ok(html.includes('id="'+id+'"'))});
+
+const {runExperiment}=require('../infinity-worker.js');
+test('INFINITY deterministic search and physical checks',()=>{const options={seed:6026,count:10000,volumeMM3:14,totalCurrent:4};const a=runExperiment(options),b=runExperiment(options);assert.deepEqual(a,b);assert.equal(a.count,10000);assert.ok(Object.values(a.checks).every(Boolean));assert.ok(a.bestLossW<=a.uniformLossW);assert.ok(a.bestLossW>=a.lowerBoundW*(1-1e-10));assert.ok(Math.abs(a.analyticLossW/a.uniformLossW-.64)<1e-12);});
+test('INFINITY rejects invalid workload',()=>assert.throws(()=>runExperiment({seed:1,count:1000001,volumeMM3:14,totalCurrent:4})));
