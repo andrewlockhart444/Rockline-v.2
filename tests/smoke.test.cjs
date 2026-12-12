@@ -30,3 +30,5 @@ test('SINGULARITY controls and cache',()=>{for(const id of ['jarvisRun','aegisRu
 const s2=require('../singularity2.js');
 test('SINGULARITY II mesh conservation and disconnected source',()=>{const a=s2.mesh(.01,4);assert.ok(a.connected);assert.ok(a.currentResidualA<1e-10);assert.ok(a.energyResidualW<1e-10);assert.equal(s2.mesh(.01,4,[0,1]).connected,false);assert.ok(s2.mesh(.01,4,[3,5]).currentResidualA<1e-10)});
 test('natural routing is bounded',()=>{assert.deepEqual(s2.natural('calculate copper loss for 100 mm length, 1 mm width, 35 um thickness, 2 A').values,[100,1,35,2]);assert.equal(s2.natural('open 3d lab').tool,'dimensionPanel');assert.throws(()=>s2.natural('execute arbitrary code'))});
+
+test('TITAN mobile assets and controls',()=>{new vm.Script(fs.readFileSync('titan.js','utf8'));for(const id of ['titanChat','titanLab','captureFile','titanCheck','chatToolHelp','secureEnable','infRun','dimCanvas','docForm'])assert.ok(html.includes('id="'+id+'"'));assert.ok(fs.readFileSync('sw.js','utf8').includes('./titan.css'))});

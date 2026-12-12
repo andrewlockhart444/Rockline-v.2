@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.6
+# ROCKLINE OS — AXIOM Field Edition 2.0
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -24,3 +24,6 @@ JARVIS explicit local tool routing; AEGIS ideal parallel-path DC model; PROMETHE
 
 ## SINGULARITY II experimental
 Bounded natural-language shortcuts, 3x3 DC resistor mesh with multiple open edges, sequential local model reviews, opt-in AES-GCM active record encryption. Export backup first, use one tab, lock before closing. No recovery for forgotten passwords. Active-memory and third-party script risks remain; not audited for confidential records. Browser migration, lock and model workflow require device testing.
+
+## TITAN mobile
+Mobile layout, focused labs, explicit chat tool routes, local photo preview/share, diagnostics and completed INFINITY result checkpoints (plaintext only; disabled under active encryption). In-progress computation cannot resume. No OCR or native build shipped. Browser regression tests use Chromium mobile viewport, not physical iOS. Native wrapper preparation is documented in native/README.md.

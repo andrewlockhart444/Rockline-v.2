@@ -1,0 +1,2 @@
+# Native wrapper preparation
+Keep the GitHub Pages PWA as the canonical free distribution. A future Capacitor wrapper should copy only runtime assets to a dedicated web directory, retain same origin storage semantics where possible, and explicitly migrate records via encrypted backup (native WebView storage is separate). Use a Mac with Xcode for iOS signing and device testing. No signing, native project generation, App Store enrollment or paid membership is performed by this release. Camera and filesystem permissions need separate native review.
