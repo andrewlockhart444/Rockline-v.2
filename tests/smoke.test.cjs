@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const html=fs.readFileSync('index.html','utf8'), code=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+test('script parses',()=>new vm.Script(code));
+test('workers parse',()=>{for(const f of ['sw.js','model-worker.js'])new vm.Script(fs.readFileSync(f,'utf8'))});
+test('manifest references existing files',()=>{const m=JSON.parse(fs.readFileSync('manifest.webmanifest'));for(const i of m.icons)assert.ok(fs.existsSync(i.src));assert.equal(m.display,'standalone')});
+const ctx=vm.createContext({});vm.runInContext(code.slice(code.indexOf('const doctrine='),code.indexOf('function go(page)')),ctx);
+test('24 unique commands',()=>assert.equal(vm.runInContext('new Set(commands.map(c=>c[0])).size',ctx),24));
+test('command routing and no fake AI',()=>{assert.match(vm.runInContext("coreReply('AXIOM')",ctx),/RMS/);assert.match(vm.runInContext("coreReply('zzzz')",ctx),/offline research guide/)});
+test('copper physics and invalid inputs',()=>{const r=vm.runInContext('calc(100,1,35,2)',ctx);assert.ok(Math.abs(r.R-.048)<1e-12);assert.ok(Math.abs(r.P-.192)<1e-12);assert.throws(()=>vm.runInContext('calc(100,0,35,2)',ctx))});
+test('new controls exist',()=>{for(const id of ['commandSearch','ledgerSearch','importFile','offlineStatus','refreshApp'])assert.ok(html.includes('id="'+id+'"'))});

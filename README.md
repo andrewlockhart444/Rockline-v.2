@@ -1,10 +1,11 @@
-# Rockline OS — AXIOM Field Edition
-Generic static web application. No subscription or paid inference API is required. This is a development prototype, not a secure multiuser research vault.
+# ROCKLINE OS — AXIOM Field Edition 1.1
+A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
+
+## Features
+24 searchable offline command guides, optional small on-device language model, copper calculator, searchable local experiment ledger, JSON export and validated backup restoration, versioned service worker and update checking.
 
 ## Installation
-Enable GitHub Pages from main / (root) in Settings > Pages. Open the verified HTTPS site in Safari and choose Share > Add to Home Screen. The service worker attempts to cache the shell on first load.
+Open the deployed HTTPS site in Safari, use Share > Add to Home Screen. Offline shell requires a successful initial cache installation. Model downloads are optional and separate; browser resources and cache eviction can limit inference. No autonomous research, live ChatGPT access, cross-device sync, identity verification or encrypted storage. Do not enter confidential data. Exports contain plaintext local records. Public code contains generic guidance only.
 
-## Functions and limits
-The offline core is a deterministic research guide with 16 commands, a bulk DC copper calculator, local chat and a local experiment ledger. Commands do not launch external research or autonomous workers. Optional on-device generation downloads public Transformers.js and Qwen2.5-0.5B-Instruct ONNX weights; device resources and compatibility limit operation. Inference, service-worker caching and physical iPhone installation remain unverified. No authentication, encryption or cross-device synchronization is implemented. Do not enter sensitive or proprietary information. Exports are plaintext JSON.
-
-Public repository contains generic application code only. Founder A/B are labels, not authenticated identities.
+## Validation
+GitHub Actions runs static checks on the HTML, worker scripts, manifest and command/engineering logic. These do not certify browser compatibility, AI inference or security. Run locally with Node: node --test tests/smoke.test.cjs.
