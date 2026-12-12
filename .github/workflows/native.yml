@@ -1,0 +1,27 @@
+name: Validate native preparation
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: native
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run check
+      - run: npm run stage
+      - run: npx cap --version
+      - run: npm run android:add
+      - run: npm run android:sync
+      - run: test -f android/app/src/main/assets/public/index.html
+      - run: test -f android/app/src/main/assets/public/infinity-worker.js
