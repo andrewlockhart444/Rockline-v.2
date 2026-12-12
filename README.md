@@ -1,4 +1,4 @@
-# ROCKLINE OS — AXIOM Field Edition 1.2
+# ROCKLINE OS — AXIOM Field Edition 1.3
 A generic, free static research workspace. No paid inference API or subscription required. Not an authenticated research vault.
 
 ## Features
@@ -12,3 +12,6 @@ GitHub Actions runs static checks on the HTML, worker scripts, manifest and comm
 
 ## INFINITY
 The Lab runs an actual seeded five-edge fixed-current DC conductor optimization in a dedicated browser worker. Up to one million random samples per run; cancellation stops the worker. Results include uniform baseline, analytic lower bound, material/current/energy checks and JSON export. The analytic result is not a physical test; no thermal, fault or fabrication model. Keep app open during computation.
+
+## Local knowledge and AI
+Select Qwen 0.5B or experimental 1.5B in Settings. Import nonconfidential TXT/Markdown or paste notes in Library. Keyword retrieval supplies up to three excerpts to the local model; the offline core can display excerpts directly. Library records persist locally and are included in JSON backup/restore. No encrypted storage or sync. Model inference on iPhone remains unverified.
