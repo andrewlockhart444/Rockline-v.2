@@ -5,7 +5,7 @@ function ui(){for(const id of controls)e(id).disabled=active;e('omegaRun').disab
 function show(){const ranking=C.rank(results);e('omegaResults').textContent=JSON.stringify({randomEvaluations:results.filter(r=>r.kind==='tree').reduce((s,r)=>s+r.count,0),meshCases:results.filter(r=>r.kind==='mesh').length,ranking,results,limitations:'Fixed ideal DC models only; no fabrication, thermal validation or proof of novelty.'},null,2);ui()}
 function abort(){if(!active)return;epoch++;active=false;clearTimeout(timer);if(w){w.terminate();w=null}if(aiRelease){const release=aiRelease;aiRelease=null;release(true)}status('Cancelled; only validated completed results retained');show()}
 window.omegaRunning=()=>active;window.omegaAbort=abort;
-function available(){if(active||busy||infWorker||window.legionRunning?.())throw Error('Finish active AI or numerical work first')}
+function available(){if(window.distributedRunning?.())throw Error('Finish distributed task first');if(active||busy||infWorker||window.legionRunning?.())throw Error('Finish active AI or numerical work first')}
 function read(){command=e('omegaCommand').value.trim();if(!command||command.length>400)throw Error('Enter a research command');inputs=C.params({seed:Number(e('omegaSeed').value),volume:Number(e('omegaVolume').value),current:Number(e('omegaCurrent').value)})}
 function setPlan(p,origin){proposal=p;e('omegaProposal').textContent=JSON.stringify({origin,command,inputs,proposal:p,approval:'Review before executing. AI hypothesis is unverified.'},null,2);ui()}
 e('omegaPlan').onclick=()=>{try{available();read();setPlan(C.fallback(command),'Deterministic')}catch(x){status(x.message)}};
